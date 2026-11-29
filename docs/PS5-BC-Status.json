@@ -430714,5 +430714,16 @@
     "neoEnable": null,
     "ps5bc": "COMPATIBLE",
     "date": "2026-11-28T02:07:01.7009412Z"
+  },
+  {
+    "npTitleId": "CUSA60406_00",
+    "npTitleIdshort": "CUSA60406",
+    "name": "Kaptain Brawe: A Brawe New World",
+    "region": "UB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-11-29T02:08:31.8035628Z"
   }
 ]
