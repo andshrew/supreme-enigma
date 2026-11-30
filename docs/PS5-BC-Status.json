@@ -430725,5 +430725,16 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-11-29T02:08:31.8035628Z"
+  },
+  {
+    "npTitleId": "CUSA60115_00",
+    "npTitleIdshort": "CUSA60115",
+    "name": "Super Night Riders S1",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-11-30T02:07:23.5068617Z"
   }
 ]
