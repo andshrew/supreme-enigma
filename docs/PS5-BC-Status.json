@@ -430736,5 +430736,71 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-11-30T02:07:23.5068617Z"
+  },
+  {
+    "npTitleId": "CUSA60231_00",
+    "npTitleIdshort": "CUSA60231",
+    "name": "Hide & Hue",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-01T02:06:58.7842938Z"
+  },
+  {
+    "npTitleId": "CUSA60232_00",
+    "npTitleIdshort": "CUSA60232",
+    "name": "Hide & Hue",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-01T02:06:58.7966804Z"
+  },
+  {
+    "npTitleId": "CUSA60233_00",
+    "npTitleIdshort": "CUSA60233",
+    "name": "Hide & Hue",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-01T02:06:58.797588Z"
+  },
+  {
+    "npTitleId": "CUSA60234_00",
+    "npTitleIdshort": "CUSA60234",
+    "name": "Hide & Hue",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-01T02:06:58.7983673Z"
+  },
+  {
+    "npTitleId": "CUSA60389_00",
+    "npTitleIdshort": "CUSA60389",
+    "name": "Arrowstorm Ascendant",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-01T02:06:58.7989542Z"
+  },
+  {
+    "npTitleId": "CUSA60508_00",
+    "npTitleIdshort": "CUSA60508",
+    "name": "Starfall Defenders 2",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-01T02:06:58.7995108Z"
   }
 ]
