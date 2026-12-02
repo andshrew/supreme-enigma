@@ -430802,5 +430802,49 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-01T02:06:58.7995108Z"
+  },
+  {
+    "npTitleId": "CUSA59503_00",
+    "npTitleIdshort": "CUSA59503",
+    "name": "Blightstone",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-02T02:07:05.7975922Z"
+  },
+  {
+    "npTitleId": "CUSA59831_00",
+    "npTitleIdshort": "CUSA59831",
+    "name": "Technocide",
+    "region": "EB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-02T02:07:05.8215399Z"
+  },
+  {
+    "npTitleId": "CUSA59864_00",
+    "npTitleIdshort": "CUSA59864",
+    "name": "ONE MAP - Never Ending Battle Royale BETA",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-02T02:07:05.8225254Z"
+  },
+  {
+    "npTitleId": "CUSA60346_00",
+    "npTitleIdshort": "CUSA60346",
+    "name": "Cozy Christmas Jigsaw Puzzles",
+    "region": "UB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-02T02:07:05.823173Z"
   }
 ]
