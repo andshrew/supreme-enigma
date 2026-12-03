@@ -430846,5 +430846,71 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-02T02:07:05.823173Z"
+  },
+  {
+    "npTitleId": "CUSA52680_00",
+    "npTitleIdshort": "CUSA52680",
+    "name": "Fall Up ピョンピョン大冒険",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-03T02:07:39.2262455Z"
+  },
+  {
+    "npTitleId": "CUSA59730_00",
+    "npTitleIdshort": "CUSA59730",
+    "name": "YAMIGATARI: FOR3ST",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-03T02:07:39.2499422Z"
+  },
+  {
+    "npTitleId": "CUSA60301_00",
+    "npTitleIdshort": "CUSA60301",
+    "name": "Sort The Bunnies",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-03T02:07:39.2518986Z"
+  },
+  {
+    "npTitleId": "CUSA60322_00",
+    "npTitleIdshort": "CUSA60322",
+    "name": "NEVER A PENALTY",
+    "region": "UB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-03T02:07:39.2531826Z"
+  },
+  {
+    "npTitleId": "CUSA60439_00",
+    "npTitleIdshort": "CUSA60439",
+    "name": "Carrot Smash 2",
+    "region": "UB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-03T02:07:39.254577Z"
+  },
+  {
+    "npTitleId": "CUSA60513_00",
+    "npTitleIdshort": "CUSA60513",
+    "name": "Toy Machines: Playroom Rally",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-03T02:07:39.2554515Z"
   }
 ]
