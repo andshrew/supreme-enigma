@@ -430912,5 +430912,126 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-03T02:07:39.2554515Z"
+  },
+  {
+    "npTitleId": "CUSA58543_00",
+    "npTitleIdshort": "CUSA58543",
+    "name": "Where the Heart Rests",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7645257Z"
+  },
+  {
+    "npTitleId": "CUSA59745_00",
+    "npTitleIdshort": "CUSA59745",
+    "name": "Arcade Archives TECMO CUP",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7768645Z"
+  },
+  {
+    "npTitleId": "CUSA59788_00",
+    "npTitleIdshort": "CUSA59788",
+    "name": "MANIC MINER",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7809134Z"
+  },
+  {
+    "npTitleId": "CUSA59860_00",
+    "npTitleIdshort": "CUSA59860",
+    "name": "Alphadia F",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7816539Z"
+  },
+  {
+    "npTitleId": "CUSA59970_00",
+    "npTitleIdshort": "CUSA59970",
+    "name": "Block Jam 3D",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7825895Z"
+  },
+  {
+    "npTitleId": "CUSA60291_00",
+    "npTitleIdshort": "CUSA60291",
+    "name": "Dew Weaver",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7831868Z"
+  },
+  {
+    "npTitleId": "CUSA60292_00",
+    "npTitleIdshort": "CUSA60292",
+    "name": "Dew Weaver",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7841145Z"
+  },
+  {
+    "npTitleId": "CUSA60293_00",
+    "npTitleIdshort": "CUSA60293",
+    "name": "Dew Weaver",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7850309Z"
+  },
+  {
+    "npTitleId": "CUSA60294_00",
+    "npTitleIdshort": "CUSA60294",
+    "name": "Dew Weaver",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7859711Z"
+  },
+  {
+    "npTitleId": "CUSA60396_00",
+    "npTitleIdshort": "CUSA60396",
+    "name": "Minigolf Brake!",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7865448Z"
+  },
+  {
+    "npTitleId": "CUSA60465_00",
+    "npTitleIdshort": "CUSA60465",
+    "name": "Hell Village: A Horror Story",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-04T02:06:59.7874488Z"
   }
 ]
