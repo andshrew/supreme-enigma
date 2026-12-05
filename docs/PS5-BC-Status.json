@@ -431033,5 +431033,93 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-04T02:06:59.7874488Z"
+  },
+  {
+    "npTitleId": "CUSA39363_00",
+    "npTitleIdshort": "CUSA39363",
+    "name": "Power The Light",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-05T02:07:19.7690987Z"
+  },
+  {
+    "npTitleId": "CUSA59721_00",
+    "npTitleIdshort": "CUSA59721",
+    "name": "Fate/EXTRA Record PS4 & PS5",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-05T02:07:19.7766228Z"
+  },
+  {
+    "npTitleId": "CUSA59735_00",
+    "npTitleIdshort": "CUSA59735",
+    "name": "Fate/EXTRA Record PS4 & PS5",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-05T02:07:19.778491Z"
+  },
+  {
+    "npTitleId": "CUSA59957_00",
+    "npTitleIdshort": "CUSA59957",
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-05T02:07:19.7790761Z"
+  },
+  {
+    "npTitleId": "CUSA60193_00",
+    "npTitleIdshort": "CUSA60193",
+    "name": "Push & Bloom",
+    "region": "JB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-05T02:07:19.7796923Z"
+  },
+  {
+    "npTitleId": "CUSA60214_00",
+    "npTitleIdshort": "CUSA60214",
+    "name": "Yolk & Yonder",
+    "region": "JB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-05T02:07:19.7802464Z"
+  },
+  {
+    "npTitleId": "CUSA60323_00",
+    "npTitleIdshort": "CUSA60323",
+    "name": "Jungle Shoot",
+    "region": "HB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-05T02:07:19.7808297Z"
+  },
+  {
+    "npTitleId": "CUSA60340_00",
+    "npTitleIdshort": "CUSA60340",
+    "name": "Doctor Odd Duck",
+    "region": "UB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-05T02:07:19.7816654Z"
   }
 ]
