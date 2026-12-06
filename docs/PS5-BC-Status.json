@@ -431105,9 +431105,9 @@
     "npTitleIdshort": "CUSA60323",
     "name": "Jungle Shoot",
     "region": "HB",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-05T02:07:19.7808297Z"
   },
@@ -431121,5 +431121,16 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-05T02:07:19.7816654Z"
+  },
+  {
+    "npTitleId": "CUSA60539_00",
+    "npTitleIdshort": "CUSA60539",
+    "name": "Pro Blackjack",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-06T02:07:12.7120856Z"
   }
 ]
