@@ -431132,5 +431132,82 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-06T02:07:12.7120856Z"
+  },
+  {
+    "npTitleId": "CUSA39364_00",
+    "npTitleIdshort": "CUSA39364",
+    "name": "Power The Light",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-07T02:07:12.7405345Z"
+  },
+  {
+    "npTitleId": "CUSA39366_00",
+    "npTitleIdshort": "CUSA39366",
+    "name": "Power The Light",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-07T02:07:12.7722403Z"
+  },
+  {
+    "npTitleId": "CUSA60315_00",
+    "npTitleIdshort": "CUSA60315",
+    "name": "Snail Sprint",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-07T02:07:12.7732004Z"
+  },
+  {
+    "npTitleId": "CUSA60316_00",
+    "npTitleIdshort": "CUSA60316",
+    "name": "Snail Sprint",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-07T02:07:12.7738847Z"
+  },
+  {
+    "npTitleId": "CUSA60317_00",
+    "npTitleIdshort": "CUSA60317",
+    "name": "Snail Sprint",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-07T02:07:12.774766Z"
+  },
+  {
+    "npTitleId": "CUSA60318_00",
+    "npTitleIdshort": "CUSA60318",
+    "name": "Snail Sprint",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-07T02:07:12.7756177Z"
+  },
+  {
+    "npTitleId": "CUSA60379_00",
+    "npTitleIdshort": "CUSA60379",
+    "name": "Jeff Run",
+    "region": "HB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-07T02:07:12.7763022Z"
   }
 ]
