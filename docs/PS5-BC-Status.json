@@ -431204,10 +431204,32 @@
     "npTitleIdshort": "CUSA60379",
     "name": "Jeff Run",
     "region": "HB",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-07T02:07:12.7763022Z"
+  },
+  {
+    "npTitleId": "CUSA59950_00",
+    "npTitleIdshort": "CUSA59950",
+    "name": "Fix&Flip Dream House",
+    "region": "JB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-08T02:07:06.3365771Z"
+  },
+  {
+    "npTitleId": "CUSA60325_00",
+    "npTitleIdshort": "CUSA60325",
+    "name": "Troll Slayer",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-08T02:07:06.3535578Z"
   }
 ]
