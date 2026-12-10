@@ -430918,9 +430918,9 @@
     "npTitleIdshort": "CUSA58543",
     "name": "Where the Heart Rests",
     "region": "EP",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-04T02:06:59.7645257Z"
   },
@@ -431253,5 +431253,159 @@
     "neoEnable": null,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-09T02:07:29.6847159Z"
+  },
+  {
+    "npTitleId": "CUSA58044_00",
+    "npTitleIdshort": "CUSA58044",
+    "name": "Last Batallion Defense",
+    "region": "HB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6251784Z"
+  },
+  {
+    "npTitleId": "CUSA59481_00",
+    "npTitleIdshort": "CUSA59481",
+    "name": "Dancin' Divas",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6546293Z"
+  },
+  {
+    "npTitleId": "CUSA59616_00",
+    "npTitleIdshort": "CUSA59616",
+    "name": "Aeruta",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.656995Z"
+  },
+  {
+    "npTitleId": "CUSA59765_00",
+    "npTitleIdshort": "CUSA59765",
+    "name": "トリネア",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.657764Z"
+  },
+  {
+    "npTitleId": "CUSA59766_00",
+    "npTitleIdshort": "CUSA59766",
+    "name": "ソングマスター",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6587312Z"
+  },
+  {
+    "npTitleId": "CUSA60107_00",
+    "npTitleIdshort": "CUSA60107",
+    "name": "Arcade Archives SPACE CHASER",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6593483Z"
+  },
+  {
+    "npTitleId": "CUSA60174_00",
+    "npTitleIdshort": "CUSA60174",
+    "name": "Race Condition",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6599076Z"
+  },
+  {
+    "npTitleId": "CUSA60243_00",
+    "npTitleIdshort": "CUSA60243",
+    "name": "Pond Bloom",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6606603Z"
+  },
+  {
+    "npTitleId": "CUSA60244_00",
+    "npTitleIdshort": "CUSA60244",
+    "name": "Pond Bloom",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6614046Z"
+  },
+  {
+    "npTitleId": "CUSA60245_00",
+    "npTitleIdshort": "CUSA60245",
+    "name": "Pond Bloom",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6622739Z"
+  },
+  {
+    "npTitleId": "CUSA60246_00",
+    "npTitleIdshort": "CUSA60246",
+    "name": "Pond Bloom",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6631125Z"
+  },
+  {
+    "npTitleId": "CUSA60387_00",
+    "npTitleIdshort": "CUSA60387",
+    "name": "Ultramarinos Simulator",
+    "region": "UB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6639212Z"
+  },
+  {
+    "npTitleId": "CUSA60404_00",
+    "npTitleIdshort": "CUSA60404",
+    "name": "Walter Walnut",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.664714Z"
+  },
+  {
+    "npTitleId": "CUSA60457_00",
+    "npTitleIdshort": "CUSA60457",
+    "name": "Mothergraft",
+    "region": "UB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-10T02:07:15.6700518Z"
   }
 ]
