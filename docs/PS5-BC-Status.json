@@ -431407,5 +431407,82 @@
     "neoEnable": null,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-10T02:07:15.6700518Z"
+  },
+  {
+    "npTitleId": "CUSA34013_00",
+    "npTitleIdshort": "CUSA34013",
+    "name": "Quartet",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-11T02:07:20.1496107Z"
+  },
+  {
+    "npTitleId": "CUSA59466_00",
+    "npTitleIdshort": "CUSA59466",
+    "name": "Wish Upon A Llama",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-11T02:07:20.1566308Z"
+  },
+  {
+    "npTitleId": "CUSA59764_00",
+    "npTitleIdshort": "CUSA59764",
+    "name": "フェーダ The Emblem of Justice",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-11T02:07:20.1572257Z"
+  },
+  {
+    "npTitleId": "CUSA59902_00",
+    "npTitleIdshort": "CUSA59902",
+    "name": "Golf Orbit",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-11T02:07:20.158126Z"
+  },
+  {
+    "npTitleId": "CUSA59919_00",
+    "npTitleIdshort": "CUSA59919",
+    "name": "Full Throttle all American Racing",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-11T02:07:20.1600778Z"
+  },
+  {
+    "npTitleId": "CUSA59963_00",
+    "npTitleIdshort": "CUSA59963",
+    "name": "Fubo",
+    "region": "HP",
+    "category": "gde",
+    "psVr": 0,
+    "neoEnable": 0,
+    "ps5bc": "N/A",
+    "date": "2026-12-11T02:07:20.1631399Z"
+  },
+  {
+    "npTitleId": "CUSA60108_00",
+    "npTitleIdshort": "CUSA60108",
+    "name": "A Tower Full of Cats",
+    "region": "JP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-11T02:07:20.1639085Z"
   }
 ]
