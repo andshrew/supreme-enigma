@@ -431484,5 +431484,27 @@
     "neoEnable": null,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-11T02:07:20.1639085Z"
+  },
+  {
+    "npTitleId": "CUSA60358_00",
+    "npTitleIdshort": "CUSA60358",
+    "name": "【体験版】 ダンジョンアーティファクト",
+    "region": "JP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-12T02:07:13.196927Z"
+  },
+  {
+    "npTitleId": "CUSA60374_00",
+    "npTitleIdshort": "CUSA60374",
+    "name": "Cat in the Box",
+    "region": "HB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-12T02:07:13.2197262Z"
   }
 ]
