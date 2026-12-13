@@ -431501,10 +431501,76 @@
     "npTitleIdshort": "CUSA60374",
     "name": "Cat in the Box",
     "region": "HB",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-12T02:07:13.2197262Z"
+  },
+  {
+    "npTitleId": "CUSA60247_00",
+    "npTitleIdshort": "CUSA60247",
+    "name": "Orbit Garden",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-13T02:07:08.9080357Z"
+  },
+  {
+    "npTitleId": "CUSA60248_00",
+    "npTitleIdshort": "CUSA60248",
+    "name": "Orbit Garden",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-13T02:07:08.9335048Z"
+  },
+  {
+    "npTitleId": "CUSA60249_00",
+    "npTitleIdshort": "CUSA60249",
+    "name": "Orbit Garden",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-13T02:07:08.9345681Z"
+  },
+  {
+    "npTitleId": "CUSA60250_00",
+    "npTitleIdshort": "CUSA60250",
+    "name": "Orbit Garden",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-13T02:07:08.9354655Z"
+  },
+  {
+    "npTitleId": "CUSA60559_00",
+    "npTitleIdshort": "CUSA60559",
+    "name": "Nitro Drift Racer",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-13T02:07:08.9363605Z"
+  },
+  {
+    "npTitleId": "CUSA60560_00",
+    "npTitleIdshort": "CUSA60560",
+    "name": "Choppers Global War",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-13T02:07:08.9373605Z"
   }
 ]
