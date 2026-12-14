@@ -431572,5 +431572,27 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-13T02:07:08.9373605Z"
+  },
+  {
+    "npTitleId": "CUSA60347_00",
+    "npTitleIdshort": "CUSA60347",
+    "name": "Slotline",
+    "region": "UB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-14T02:07:21.4438643Z"
+  },
+  {
+    "npTitleId": "CUSA60584_00",
+    "npTitleIdshort": "CUSA60584",
+    "name": "Pro Roulette",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-14T02:07:21.4648125Z"
   }
 ]
