@@ -431259,9 +431259,9 @@
     "npTitleIdshort": "CUSA58044",
     "name": "Last Batallion Defense",
     "region": "HB",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-10T02:07:15.6251784Z"
   },
@@ -431402,9 +431402,9 @@
     "npTitleIdshort": "CUSA60457",
     "name": "Mothergraft",
     "region": "UB",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-10T02:07:15.6700518Z"
   },
@@ -431594,5 +431594,93 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-14T02:07:21.4648125Z"
+  },
+  {
+    "npTitleId": "CUSA59723_00",
+    "npTitleIdshort": "CUSA59723",
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-15T02:07:31.5573098Z"
+  },
+  {
+    "npTitleId": "CUSA60212_00",
+    "npTitleIdshort": "CUSA60212",
+    "name": "INAZUMA ELEVEN: Victory Road Demo",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-15T02:07:31.5866916Z"
+  },
+  {
+    "npTitleId": "CUSA60251_00",
+    "npTitleIdshort": "CUSA60251",
+    "name": "Two-String Kite",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-15T02:07:31.5877146Z"
+  },
+  {
+    "npTitleId": "CUSA60270_00",
+    "npTitleIdshort": "CUSA60270",
+    "name": "Rock, Paper, Rumble",
+    "region": "HP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-15T02:07:31.5887056Z"
+  },
+  {
+    "npTitleId": "CUSA60330_00",
+    "npTitleIdshort": "CUSA60330",
+    "name": "Treetop Trials",
+    "region": "JB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-15T02:07:31.5909912Z"
+  },
+  {
+    "npTitleId": "CUSA60405_00",
+    "npTitleIdshort": "CUSA60405",
+    "name": "More Water!",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-15T02:07:31.5918785Z"
+  },
+  {
+    "npTitleId": "CUSA60419_00",
+    "npTitleIdshort": "CUSA60419",
+    "name": "Mille-Feuille Stolen Harvest",
+    "region": "HB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-15T02:07:31.5927608Z"
+  },
+  {
+    "npTitleId": "CUSA60461_00",
+    "npTitleIdshort": "CUSA60461",
+    "name": "Shapes to Hell",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-15T02:07:31.5980397Z"
   }
 ]
