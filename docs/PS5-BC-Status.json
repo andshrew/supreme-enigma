@@ -431682,5 +431682,93 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-15T02:07:31.5980397Z"
+  },
+  {
+    "npTitleId": "CUSA49349_00",
+    "npTitleIdshort": "CUSA49349",
+    "name": "違う冬のぼくら",
+    "region": "HP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-16T02:07:17.5150728Z"
+  },
+  {
+    "npTitleId": "CUSA55647_00",
+    "npTitleIdshort": "CUSA55647",
+    "name": "Ratchet & Clank",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-16T02:07:17.5426634Z"
+  },
+  {
+    "npTitleId": "CUSA59888_00",
+    "npTitleIdshort": "CUSA59888",
+    "name": "Merge Match March",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-16T02:07:17.5449741Z"
+  },
+  {
+    "npTitleId": "CUSA60200_00",
+    "npTitleIdshort": "CUSA60200",
+    "name": "You're Nuts!",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-16T02:07:17.5457449Z"
+  },
+  {
+    "npTitleId": "CUSA60252_00",
+    "npTitleIdshort": "CUSA60252",
+    "name": "Two-String Kite",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-16T02:07:17.5464242Z"
+  },
+  {
+    "npTitleId": "CUSA60253_00",
+    "npTitleIdshort": "CUSA60253",
+    "name": "Two-String Kite",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-16T02:07:17.5470716Z"
+  },
+  {
+    "npTitleId": "CUSA60254_00",
+    "npTitleIdshort": "CUSA60254",
+    "name": "Two-String Kite",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-16T02:07:17.5477185Z"
+  },
+  {
+    "npTitleId": "CUSA60393_00",
+    "npTitleIdshort": "CUSA60393",
+    "name": "Danchi Days",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-16T02:07:17.5486339Z"
   }
 ]
