@@ -431710,9 +431710,9 @@
     "npTitleIdshort": "CUSA59888",
     "name": "Merge Match March",
     "region": "UP",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-16T02:07:17.5449741Z"
   },
@@ -431770,5 +431770,82 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-16T02:07:17.5486339Z"
+  },
+  {
+    "npTitleId": "CUSA59478_00",
+    "npTitleIdshort": "CUSA59478",
+    "name": "Arcade Archives RIDGE RACER 2",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-17T02:07:17.1568943Z"
+  },
+  {
+    "npTitleId": "CUSA59932_00",
+    "npTitleIdshort": "CUSA59932",
+    "name": "Sanitarium Enhanced",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-17T02:07:17.2163767Z"
+  },
+  {
+    "npTitleId": "CUSA60150_00",
+    "npTitleIdshort": "CUSA60150",
+    "name": "The Preservation District",
+    "region": "JB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-17T02:07:17.2183969Z"
+  },
+  {
+    "npTitleId": "CUSA60151_00",
+    "npTitleIdshort": "CUSA60151",
+    "name": "The Preservation District",
+    "region": "JB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-17T02:07:17.2190108Z"
+  },
+  {
+    "npTitleId": "CUSA60408_00",
+    "npTitleIdshort": "CUSA60408",
+    "name": "Grimzone",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-17T02:07:17.2196069Z"
+  },
+  {
+    "npTitleId": "CUSA60444_00",
+    "npTitleIdshort": "CUSA60444",
+    "name": "Spellthief Erinn",
+    "region": "HB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-17T02:07:17.2201741Z"
+  },
+  {
+    "npTitleId": "CUSA60479_00",
+    "npTitleIdshort": "CUSA60479",
+    "name": "Dead Cute Closing Time: Zombies After Hours",
+    "region": "HP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-17T02:07:17.2253989Z"
   }
 ]
