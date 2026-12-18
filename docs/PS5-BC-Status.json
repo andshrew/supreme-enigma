@@ -431457,9 +431457,9 @@
     "npTitleIdshort": "CUSA59919",
     "name": "Full Throttle all American Racing",
     "region": "EP",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-11T02:07:20.1600778Z"
   },
@@ -431847,5 +431847,93 @@
     "neoEnable": null,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-17T02:07:17.2253989Z"
+  },
+  {
+    "npTitleId": "CUSA57899_00",
+    "npTitleIdshort": "CUSA57899",
+    "name": "Mega Man: Dual Override PS4 & PS5",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-18T02:07:15.8934701Z"
+  },
+  {
+    "npTitleId": "CUSA59767_00",
+    "npTitleIdshort": "CUSA59767",
+    "name": "WITCH ON THE HOLY NIGHT",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-18T02:07:15.9176859Z"
+  },
+  {
+    "npTitleId": "CUSA60121_00",
+    "npTitleIdshort": "CUSA60121",
+    "name": "Legend of Hand",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-18T02:07:15.9200211Z"
+  },
+  {
+    "npTitleId": "CUSA60191_00",
+    "npTitleIdshort": "CUSA60191",
+    "name": "Blades For Hire",
+    "region": "EB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-18T02:07:15.9208148Z"
+  },
+  {
+    "npTitleId": "CUSA60329_00",
+    "npTitleIdshort": "CUSA60329",
+    "name": "Rage Swarm",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-18T02:07:15.921475Z"
+  },
+  {
+    "npTitleId": "CUSA60418_00",
+    "npTitleIdshort": "CUSA60418",
+    "name": "Comunidad de Zombis",
+    "region": "UB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-18T02:07:15.922099Z"
+  },
+  {
+    "npTitleId": "CUSA60490_00",
+    "npTitleIdshort": "CUSA60490",
+    "name": "Super Trix's Adventures: Heart of the Forest",
+    "region": "UB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-18T02:07:15.9227381Z"
+  },
+  {
+    "npTitleId": "CUSA60522_00",
+    "npTitleIdshort": "CUSA60522",
+    "name": "Brawlmancer",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-18T02:07:15.923412Z"
   }
 ]
