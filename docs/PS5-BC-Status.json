@@ -431919,9 +431919,9 @@
     "npTitleIdshort": "CUSA60490",
     "name": "Super Trix's Adventures: Heart of the Forest",
     "region": "UB",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-18T02:07:15.9227381Z"
   },
@@ -431935,5 +431935,104 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-18T02:07:15.923412Z"
+  },
+  {
+    "npTitleId": "CUSA59540_00",
+    "npTitleIdshort": "CUSA59540",
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "region": "JP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-19T02:07:26.6699741Z"
+  },
+  {
+    "npTitleId": "CUSA59736_00",
+    "npTitleIdshort": "CUSA59736",
+    "name": "Fate/EXTRA Record DEMO ver.",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-19T02:07:26.6884626Z"
+  },
+  {
+    "npTitleId": "CUSA59818_00",
+    "npTitleIdshort": "CUSA59818",
+    "name": "Lucky Luke: Lonesome Cowboy Collection",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-19T02:07:26.6897174Z"
+  },
+  {
+    "npTitleId": "CUSA59897_00",
+    "npTitleIdshort": "CUSA59897",
+    "name": "Magician's Basic Tune",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-19T02:07:26.6928119Z"
+  },
+  {
+    "npTitleId": "CUSA60255_00",
+    "npTitleIdshort": "CUSA60255",
+    "name": "Paper Plane Post",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-19T02:07:26.6936321Z"
+  },
+  {
+    "npTitleId": "CUSA60256_00",
+    "npTitleIdshort": "CUSA60256",
+    "name": "Paper Plane Post",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-19T02:07:26.6943331Z"
+  },
+  {
+    "npTitleId": "CUSA60257_00",
+    "npTitleIdshort": "CUSA60257",
+    "name": "Paper Plane Post",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-19T02:07:26.6950059Z"
+  },
+  {
+    "npTitleId": "CUSA60258_00",
+    "npTitleIdshort": "CUSA60258",
+    "name": "Paper Plane Post",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-19T02:07:26.6957586Z"
+  },
+  {
+    "npTitleId": "CUSA60600_00",
+    "npTitleIdshort": "CUSA60600",
+    "name": "3 Card Poker",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-19T02:07:26.6963648Z"
   }
 ]
