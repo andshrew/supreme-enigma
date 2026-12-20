@@ -432034,5 +432034,27 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-19T02:07:26.6963648Z"
+  },
+  {
+    "npTitleId": "CUSA60425_00",
+    "npTitleIdshort": "CUSA60425",
+    "name": "NOT OUR KIDS",
+    "region": "UB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-20T02:07:10.4625261Z"
+  },
+  {
+    "npTitleId": "CUSA60551_00",
+    "npTitleIdshort": "CUSA60551",
+    "name": "Seven Chambers: Zodiac Mystery",
+    "region": "UB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-20T02:07:10.4831967Z"
   }
 ]
