@@ -432056,5 +432056,60 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-20T02:07:10.4831967Z"
+  },
+  {
+    "npTitleId": "CUSA16800_00",
+    "npTitleIdshort": "CUSA16800",
+    "name": "Barton Lynch Pro Surfing",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-21T02:07:15.7905271Z"
+  },
+  {
+    "npTitleId": "CUSA60268_00",
+    "npTitleIdshort": "CUSA60268",
+    "name": "Crocs World Construction Kit 3",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-21T02:07:18.8982581Z"
+  },
+  {
+    "npTitleId": "CUSA60403_00",
+    "npTitleIdshort": "CUSA60403",
+    "name": "Verho - Curse of Faces",
+    "region": "EB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-21T02:07:18.8996338Z"
+  },
+  {
+    "npTitleId": "CUSA60500_00",
+    "npTitleIdshort": "CUSA60500",
+    "name": "Legolast Tiny Builder",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-21T02:07:18.9005794Z"
+  },
+  {
+    "npTitleId": "CUSA60554_00",
+    "npTitleIdshort": "CUSA60554",
+    "name": "Tibor: Tale of a Kind Vampire",
+    "region": "UB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-21T02:07:18.9038353Z"
   }
 ]
