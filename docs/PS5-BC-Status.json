@@ -431248,9 +431248,9 @@
     "npTitleIdshort": "CUSA60470",
     "name": "Captain Tideborne and the Siren's Call",
     "region": "HB",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-09T02:07:29.6847159Z"
   },
@@ -431666,9 +431666,9 @@
     "npTitleIdshort": "CUSA60419",
     "name": "Mille-Feuille Stolen Harvest",
     "region": "HB",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-15T02:07:31.5927608Z"
   },
@@ -431831,9 +431831,9 @@
     "npTitleIdshort": "CUSA60444",
     "name": "Spellthief Erinn",
     "region": "HB",
-    "category": null,
-    "psVr": null,
-    "neoEnable": null,
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-17T02:07:17.2201741Z"
   },
@@ -432111,5 +432111,82 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-21T02:07:18.9038353Z"
+  },
+  {
+    "npTitleId": "CUSA39382_00",
+    "npTitleIdshort": "CUSA39382",
+    "name": "Burrow Bakery",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-22T02:07:22.2516275Z"
+  },
+  {
+    "npTitleId": "CUSA39383_00",
+    "npTitleIdshort": "CUSA39383",
+    "name": "Burrow Bakery",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-22T02:07:22.274124Z"
+  },
+  {
+    "npTitleId": "CUSA60180_00",
+    "npTitleIdshort": "CUSA60180",
+    "name": "Lumi: A Cat in the Mist",
+    "region": "UB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-22T02:07:22.2749948Z"
+  },
+  {
+    "npTitleId": "CUSA60407_00",
+    "npTitleIdshort": "CUSA60407",
+    "name": "Aquapark io",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-22T02:07:22.2756098Z"
+  },
+  {
+    "npTitleId": "CUSA60434_00",
+    "npTitleIdshort": "CUSA60434",
+    "name": "Tidy Up The Christmas Shop",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-22T02:07:22.2778772Z"
+  },
+  {
+    "npTitleId": "CUSA60506_00",
+    "npTitleIdshort": "CUSA60506",
+    "name": "Mistkeeper",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-22T02:07:22.2787652Z"
+  },
+  {
+    "npTitleId": "CUSA60564_00",
+    "npTitleIdshort": "CUSA60564",
+    "name": "Haunted! But Sorted.",
+    "region": "UB",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-22T02:07:22.2793345Z"
   }
 ]
