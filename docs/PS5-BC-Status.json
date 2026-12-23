@@ -432188,5 +432188,27 @@
     "neoEnable": null,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-22T02:07:22.2793345Z"
+  },
+  {
+    "npTitleId": "CUSA39381_00",
+    "npTitleIdshort": "CUSA39381",
+    "name": "Burrow Bakery",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-23T02:07:20.3290954Z"
+  },
+  {
+    "npTitleId": "CUSA39384_00",
+    "npTitleIdshort": "CUSA39384",
+    "name": "Burrow Bakery",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-23T02:07:20.3554346Z"
   }
 ]
