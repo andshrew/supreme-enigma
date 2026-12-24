@@ -432210,5 +432210,71 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-23T02:07:20.3554346Z"
+  },
+  {
+    "npTitleId": "CUSA39178_00",
+    "npTitleIdshort": "CUSA39178",
+    "name": "Tightrope Tabby",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-24T02:07:06.3750123Z"
+  },
+  {
+    "npTitleId": "CUSA57959_00",
+    "npTitleIdshort": "CUSA57959",
+    "name": "W4IFU STATION",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-24T02:07:06.4133979Z"
+  },
+  {
+    "npTitleId": "CUSA59294_00",
+    "npTitleIdshort": "CUSA59294",
+    "name": "Arcade Archives GAIAPOLIS",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-24T02:07:06.4155322Z"
+  },
+  {
+    "npTitleId": "CUSA59870_00",
+    "npTitleIdshort": "CUSA59870",
+    "name": "I Want to Play the Villain!",
+    "region": "EP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-24T02:07:06.4166637Z"
+  },
+  {
+    "npTitleId": "CUSA59966_00",
+    "npTitleIdshort": "CUSA59966",
+    "name": "DUNGEON ARTIFACT",
+    "region": "JP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-24T02:07:06.4217814Z"
+  },
+  {
+    "npTitleId": "CUSA60483_00",
+    "npTitleIdshort": "CUSA60483",
+    "name": "Meltopia",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-24T02:07:06.4225649Z"
   }
 ]
