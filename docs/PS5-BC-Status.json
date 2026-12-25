@@ -432276,5 +432276,27 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-24T02:07:06.4225649Z"
+  },
+  {
+    "npTitleId": "CUSA26501_00",
+    "npTitleIdshort": "CUSA26501",
+    "name": "Barton Lynch Pro Surfing",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-25T02:07:18.3908063Z"
+  },
+  {
+    "npTitleId": "CUSA60109_00",
+    "npTitleIdshort": "CUSA60109",
+    "name": "Hero Making Tycoon",
+    "region": "UP",
+    "category": null,
+    "psVr": null,
+    "neoEnable": null,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-25T02:07:18.4076937Z"
   }
 ]
