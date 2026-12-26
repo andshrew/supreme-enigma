@@ -432298,5 +432298,60 @@
     "neoEnable": null,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-25T02:07:18.4076937Z"
+  },
+  {
+    "npTitleId": "CUSA39176_00",
+    "npTitleIdshort": "CUSA39176",
+    "name": "Tightrope Tabby",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-26T02:07:10.5381975Z"
+  },
+  {
+    "npTitleId": "CUSA59811_00",
+    "npTitleIdshort": "CUSA59811",
+    "name": "Cat Over Here!",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-26T02:07:10.5486521Z"
+  },
+  {
+    "npTitleId": "CUSA60491_00",
+    "npTitleIdshort": "CUSA60491",
+    "name": "Minimal Chroma Enigma",
+    "region": "JB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-26T02:07:10.553531Z"
+  },
+  {
+    "npTitleId": "CUSA60492_00",
+    "npTitleIdshort": "CUSA60492",
+    "name": "Minimal Chroma Enigma",
+    "region": "JB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-26T02:07:10.5544467Z"
+  },
+  {
+    "npTitleId": "CUSA60493_00",
+    "npTitleIdshort": "CUSA60493",
+    "name": "Minimal Chroma Enigma",
+    "region": "JB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-26T02:07:10.5551802Z"
   }
 ]
