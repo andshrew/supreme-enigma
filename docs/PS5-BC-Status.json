@@ -432353,5 +432353,27 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-26T02:07:10.5551802Z"
+  },
+  {
+    "npTitleId": "CUSA39175_00",
+    "npTitleIdshort": "CUSA39175",
+    "name": "Tightrope Tabby",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-27T02:07:28.2476163Z"
+  },
+  {
+    "npTitleId": "CUSA39177_00",
+    "npTitleIdshort": "CUSA39177",
+    "name": "Tightrope Tabby",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-27T02:07:28.2565234Z"
   }
 ]
