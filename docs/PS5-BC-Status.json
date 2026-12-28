@@ -432375,5 +432375,60 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-27T02:07:28.2565234Z"
+  },
+  {
+    "npTitleId": "CUSA39167_00",
+    "npTitleIdshort": "CUSA39167",
+    "name": "Bumble Bloom",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-28T02:07:18.418515Z"
+  },
+  {
+    "npTitleId": "CUSA39168_00",
+    "npTitleIdshort": "CUSA39168",
+    "name": "Bumble Bloom",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-28T02:07:18.4552087Z"
+  },
+  {
+    "npTitleId": "CUSA39170_00",
+    "npTitleIdshort": "CUSA39170",
+    "name": "Bumble Bloom",
+    "region": "HP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-28T02:07:18.4560902Z"
+  },
+  {
+    "npTitleId": "CUSA57290_00",
+    "npTitleIdshort": "CUSA57290",
+    "name": "Old Boy",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-28T02:07:18.4572087Z"
+  },
+  {
+    "npTitleId": "CUSA60392_00",
+    "npTitleIdshort": "CUSA60392",
+    "name": "Mewseum: Masterpieces",
+    "region": "EP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-28T02:07:18.4583369Z"
   }
 ]
