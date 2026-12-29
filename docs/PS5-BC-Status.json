@@ -432430,5 +432430,16 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-28T02:07:18.4583369Z"
+  },
+  {
+    "npTitleId": "CUSA60583_00",
+    "npTitleIdshort": "CUSA60583",
+    "name": "Beltbound",
+    "region": "HB",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-29T02:11:24.0334008Z"
   }
 ]
