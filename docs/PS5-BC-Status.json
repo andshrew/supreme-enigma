@@ -432441,5 +432441,16 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-29T02:11:24.0334008Z"
+  },
+  {
+    "npTitleId": "CUSA39169_00",
+    "npTitleIdshort": "CUSA39169",
+    "name": "Bumble Bloom",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-30T02:07:34.330012Z"
   }
 ]
