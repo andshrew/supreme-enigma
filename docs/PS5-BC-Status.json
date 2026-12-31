@@ -432452,5 +432452,38 @@
     "neoEnable": 1,
     "ps5bc": "COMPATIBLE",
     "date": "2026-12-30T02:07:34.330012Z"
+  },
+  {
+    "npTitleId": "CUSA39377_00",
+    "npTitleIdshort": "CUSA39377",
+    "name": "Otter Tackle",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-31T02:07:16.2205442Z"
+  },
+  {
+    "npTitleId": "CUSA60018_00",
+    "npTitleIdshort": "CUSA60018",
+    "name": "Arcade Archives KUNG-FU TAIKUN",
+    "region": "JP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-31T02:07:16.2384086Z"
+  },
+  {
+    "npTitleId": "CUSA60086_00",
+    "npTitleIdshort": "CUSA60086",
+    "name": "Gravity Storm: First Mission",
+    "region": "UP",
+    "category": "gd",
+    "psVr": 0,
+    "neoEnable": 1,
+    "ps5bc": "COMPATIBLE",
+    "date": "2026-12-31T02:07:16.2395221Z"
   }
 ]
